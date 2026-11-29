@@ -3,16 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
     <link rel="stylesheet" type="text/css" href="style.css">
     <title>The Clean Candy Club</title>
 </head>
 <body>
     <div id="tccc">
-        <a href="index.html"><img src="images/Logo_tCCC.png" alt="logo tCCC"></a>
-        <div id="tccc-info">
-        <div>
+    
+        <div id="external-links">
+            <div id="tccc-info">
+            <a href="index.html"><img src="images/Logo_tCCC.png" alt="logo tCCC"></a>
             <p>tCCC ★ tooth gems</p>
             <p>est. 2021</p>
+        </div>
+        <div>
             <p><a target="_blank" href="https://www.instagram.com/thecleancandyclub/">instagram</a></p>
             <p><a id="tiktok" target="_blank" href="https://www.tiktok.com/@thecleancandyclub">tiktok</a></p>
         </div>
@@ -46,8 +50,8 @@
 
     <div class="section" id="general-info">
         <div class="section-subject">
-            <div>
-            <h1>GENERAL INFORMATION</h1>
+            <div id="general-info-text">
+           <h1>GENERAL INFORMATION</h1>
             <p>
                 Tooth gems are applied similar to the way braces are - with dental bonding.
                 They will last long, without damaging your enamel. There is no pain and no permanent commitment.
@@ -60,39 +64,65 @@
                 Tooth gems can only be applied to <strong>healthy teeth!</strong> If you are unsure of the current state of your teeth, we recommend that you have a check-up before having tooth gems placed.
             </p>
             </div>
-
-            <div>
-                <div id="retainer-image">
-                    <img src="images/retainers.png">
-                </div>
-            <h1>BRACES, RETAINERS & CO.</h1>
-            <p>
-                Any kind of artificial teeth are <strong>not suitable</strong>  for tooth gems. 
-                The used dental glue is made for natural teeth. This includes veneers or facings, crowns, caps or dentures. 
-                <br><br>
-                If not all your teeth have veneers on them, we can try to find a design that works with your natural teeth. 
-                If you have retainers we will have to take a look and see if there is a safe way to put a gem on your teeth without interfering with the retainers. Same here, if you have a retainer for your upper jaw, you might be able get gems on your teeth on the bottom row.
-            </p>
-            </div>
-
-            <div>
-        </div>
-        </div>
-
-        <div class="section-subject" id="extra-info">
             <div id="age">
                 <p>If you are under 18 years old you will need  permission of a parent or a legal guardian. 
                     <br>
                     <br>
                 Bring a copy of the ID of a parent/legal guardian and their signature on the copy to the appointment. </p>
             </div>
-            <div id="gold">
-            <h1>GOLD GEMS</h1>
-            <p>
-                All Gold gems are made of 18 carat gold and are available in yellow gold and white gold.
-                <br><br>
-                The are of high quality and carefully reworked by hand. For all gold gems an advance payment of the purchase price of one gold gem, has to be payed in order for the desired gold gem to be orderd. This will usually take about 2 weeks, so make sure you contact us on time. </p>
+            <div>
+        </div>
+        </div>
+
+        <div class="section-subject" id="extra-info">
+            <div>
+            <button class="button">AFTERCARE</button>
+            <strong class="querry-icon"></strong>
+            <p class="querry" id="braces-info">
+                Do not eat or drink (except water) for 1 hour after your appointment, and avoid touching or playing with the gem while the bonding fully sets. Ideally, wait 12 hours before brushing your teeth. For the first 24 hours, stick to soft foods, and moving forward, avoid using whitening toothpastes and bleaching products.
+            </p>
             </div>
+            
+            <div>
+            <button class="button">REMOVAL & WARRANTY</button>
+            <strong class="querry-icon"></strong>
+            <p class="querry" id="braces-info">
+                Please note that we do not perform tooth gem removals. Tooth gems eventually fall off naturally as the bonding wears down, or they can be safely polished off during a routine dental check-up or cleaning. Never try to remove them yourself. If your gem falls off within 4 weeks of application, we offer one free replacement.
+            </p>
+            </div>
+            
+            <div>
+            <button class="button">CANCELLATION POLICY</button>
+            <strong class="querry-icon"></strong>
+            <p class="querry" id="braces-info">
+                Appointments must be canceled or rescheduled at least 24 hours in advance using the link in your confirmation email. Cancellations made within 24 hours of your appointment, including due to illness, will result in a late cancellation fee of €25 (Ghent) or CHF 50 (Zürich).
+            </p>
+            </div>
+            
+            <div>
+            <button class="button">18K GOLD GEMS (CUSTOM ORDERS)</button>
+            <strong class="querry-icon"></strong>
+            <p class="querry" id="braces-info">
+                Our high-quality, hand-finished gold gems are made of 18-karat yellow or white gold. Because they are ordered specifically for you, an advance payment equal to the price of one gold gem is required upon booking. Shipping takes about 10 days, so please contact us well in advance of your desired appointment.
+            </p>
+            </div>
+
+            <div>
+            <button class="button">VENEERS, CROWNS & FAKE TEETH</button>
+            <strong class="querry-icon"></strong>
+            <p class="querry" id="braces-info">
+                Dental glue only bonds to natural tooth enamel, so gems cannot be applied to artificial teeth, including veneers, crowns, caps, or dentures. If you only have partial veneers, we can design a placement around your remaining natural teeth.
+            </p>
+            </div>
+
+            <div>
+            <button class="button">BRACES & RETAINERS</button>
+            <strong class="querry-icon"></strong>
+            <p class="querry" id="braces-info">
+                Gems can be applied around the brackets of traditional braces, depending on the design and available space, and fixed metal retainers behind the teeth are no problem at all. However, gems cannot be placed under clear aligners or plastic retainers (like Invisalign) as they interfere with the fit. 
+            </p>
+            </div>
+            
         </div>
     </div>
 
@@ -132,12 +162,12 @@
             </div>
 
             <div id="gift-cards-info">
-                <h1>What a nice gift!</h1>
+                <h1>WHAT A NICE GIFT!</h1>
                 <p>
                     We offer phyisical handmade gift cards to gift your loved ones  some joy and gems. You can choose the value of the gift card yourself, anything is possible. 
                     The gift card can either be picked up at one of our Studios during opening hours or  send to you per by post.
                     <br><br>
-                    To get a gift card please contact us either via mail or Instagram.
+                    To get a gift card please contact us either via <a href="mailto:thecleancandyclub@gmail.com">mail</a> or <a href="https://www.instagram.com/thecleancandyclub/">Instagram</a>.
                 </p>
             </div>
             <!-- <div id="teeth">
@@ -160,15 +190,6 @@
     </div>
 
 
-<script>
-  (function(d) {
-    var config = {
-      kitId: 'dqj6cih',
-      scriptTimeout: 3000,
-      async: true
-    },
-    h=d.documentElement,t=setTimeout(function(){h.className=h.className.replace(/\bwf-loading\b/g,"")+" wf-inactive";},config.scriptTimeout),tk=d.createElement("script"),f=false,s=d.getElementsByTagName("script")[0],a;h.className+=" wf-loading";tk.src='https://use.typekit.net/'+config.kitId+'.js';tk.async=true;tk.onload=tk.onreadystatechange=function(){a=this.readyState;if(f||a&&a!="complete"&&a!="loaded")return;f=true;clearTimeout(t);try{Typekit.load(config)}catch(e){}};s.parentNode.insertBefore(tk,s)
-  })(document);
-</script>
+<script src="script.js"></script>
 </body>
 </html>

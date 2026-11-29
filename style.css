@@ -17,6 +17,7 @@ body{
     background-position: center;
     background-size: contain;
     background-blend-mode: hard-light;
+    padding-bottom: 10vw;
 }
 
 strong{
@@ -26,20 +27,34 @@ strong{
     letter-spacing: 2px;
 }
 
-#tccc{
+#external-links{
     display: flex;
+    flex-direction: column;
     position: fixed;
     z-index: 100;
-    right: 1vw;
+    left: 1vw;
     top: 1vw;
     text-align: right;
     text-shadow: 0px 0px 10px black;
+    width: fit-content;
+    justify-content: space-evenly;
+}
+
+#external-links #tccc-info{
+    gap: 0px;
+}
+
+#external-links{
+    left: auto;
+    right: 1vw;
+    text-align: right;
 }
 
 #tccc img{
     width: 10vw;
     -webkit-filter: drop-shadow(0px 0px 10px rgb(255, 255, 255)) invert(1);
     filter: drop-shadow(0px 0px 10px rgb(255, 255, 255)) invert(1);
+    margin-bottom: -3px;
 }
 
 #tccc img:hover{
@@ -47,39 +62,41 @@ strong{
     filter: drop-shadow(0px 0px 2px rgba(255, 255, 255, ));
 }
 
-#tccc-info{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
 
-#tccc-info p{
+#tccc p, #external-links p{
     font-size: 1vw;
     color: white;
 }
 
-#tccc-info p a{
+#tccc p a, #external-links p a{
     font-size: 1.8vw;
     color: white;
     text-decoration: none;
 }
 
-#tccc-info p a:hover, .mail:hover{
+#external-links p a:hover, .mail:hover{
     -webkit-text-stroke: 3px #FFFFFF;
 }
 
-#tccc-info #mail{
+#external-links div{
     display: flex;
-    justify-content: flex-end;
-    gap: 0.25em;
+    flex-direction: column;
+    gap: 5px;
 }
 
-#tccc-info #tiktok{
+#external-links #mail{
+    display: flex;
+    justify-content: flex-end;
+    gap: 5px;
+    flex-direction: row;
+}
+
+#external-links #tiktok{
     letter-spacing: 1.5px;
 }
 
 .mail{
-    font-size: 1vw;
+    font-size: 1.3vw;
     color: white;
     text-decoration: none;
 }
@@ -116,6 +133,11 @@ h1 a{
     font-size: 5vw;
 }
 
+.small-link{
+    font-size: unset;
+    text-decoration: none;
+}
+
 #zurich a, #gent a{
     text-decoration: none;
 }
@@ -140,13 +162,11 @@ h1 a{
     gap: 1em;
     height: 10dvh;
     position: fixed;
-    top :  1px;
+    top : 1vw;
 }
 
 #container #nav .item{
     display: flex;
-    align-items: center;
-    justify-content: center;
 }
 
 .item a{
@@ -169,6 +189,7 @@ h1 a{
     gap: 2em;
     padding: 1em;
     scroll-snap-align: center;
+    flex-direction: column;
 }
 
 .section-subject{
@@ -180,13 +201,22 @@ h1 a{
 
 #general-info .section-subject{
     gap: 1em;
+    flex-direction: row;
 }
 
+#general-info-text{
+    width: 60vw;
+    flex: none;
+}
+
+
 #extra-info{
-    width: 30vw;
     flex: none;
     justify-content: space-between;
+    flex-direction: column !important;
+    width: 60vw;
 }
+
 
 #age{
     rotate: calc(-10deg);
@@ -195,20 +225,19 @@ h1 a{
     height: fit-content;
     padding: 2.5% 1% 2.5% 1%;
     text-align: center;
+    -webkit-text-stroke: 10px #000000;
+    paint-order: stroke fill;
 }
 
 #age p{
         color: red;
 }
 
-#extra-info p, #extra-info h1{
-    -webkit-text-stroke: 10px #000000;
-    paint-order: stroke fill;
-}
 
 #gold p{
     -webkit-text-stroke: 0px #000000;
 }
+
 
 .section-subject h1{
     color: white;
@@ -224,6 +253,31 @@ h1 a{
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1em;
+}
+
+.section-subject button{
+    background-color: white;
+    color: black;
+    border: none;
+    display: flex;
+    align-items: center;
+}
+
+.section-subject button strong{
+    color: black;
+    font-size: 60px;
+}
+
+.section-subject button:hover{
+    cursor: pointer;
+}
+
+.querry{
+    display: none;
+}
+
+.querry-icon{
+    font-size: 60px;
 }
 
 #bottom-row{
@@ -330,12 +384,108 @@ h1 a{
  }
 }
 
-#gift-card-info{
+#gift-cards-info{
     display: flex;
     flex-direction: column;
-    gap: 1em;
 }
 
+#gift-cards-info a{
+    color: red;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+#gift-cards-info a:hover{
+        -webkit-text-stroke: 3px red;
+}
+
+#about-us{
+    padding: 5.5vw 0;
+    flex-direction: row;
+}
+
+#about-us h1, #about-us p, #about-us a, #about-us strong{
+    color: #FE34C8;
+    -webkit-text-stroke: #FE34C8;
+}
+
+#founding-info{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    width: 60vw;
+    flex: none;
+}
+
+#founding-info ul{
+    width: auto;
+    display: flex;
+    flex: none;
+    justify-content: space-between;
+    gap: 1em;
+    padding: 1em 0;
+}
+
+#founding-info ul li{
+    font-size: 30px;
+    width: 50%;
+    flex: none;
+    color: #FE34C8;
+    border: 5px solid black;
+    padding: 1vw;
+    text-align: center;
+    border: 5px solid #FE34C8;
+    border-radius: 100%;
+    cursor: pointer;
+    rotate: calc(-15deg);
+    display: flex;
+    align-items: center;
+    text-shadow: 0px 0px 3px #000000;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#about-us-extra{
+}
+
+.section-subject .asteriks{
+    position: absolute;
+    font-size: 70px;
+    right: 35vw;
+}
+
+#footnotes .asteriks{
+    color: #FE34C8;
+    position: relative;
+    right: 0;
+    width: fit-content;
+    font-size: 70px;
+    margin-top: -10px;
+}
+
+#footnotes{
+    display: flex;
+    width: 100%;
+    justify-content: flex-end;
+    gap: 1vw;
+}
+
+#footnotes p{
+    font-size: 20px;
+    width: 30vw;
+}
+
+#founding-info ul #studio-gent{
+    rotate: calc(10deg);
+}
+
+#founding-info ul li:hover{
+}
+
+#quote{
+    font-size: 2.5vw;
+    line-height: 3vw;
+}
 
 #teeth, #teeth-bottom{
     display: flex;
