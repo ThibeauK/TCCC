@@ -108,3 +108,24 @@ document.querySelectorAll(".button").forEach(button => {
     answer.style.display = isOpen ? "none" : "block";
   });
 });
+
+const copyMail = document.querySelector("#copymail");
+
+if (copyMail) {
+  const originalText = copyMail.textContent;
+
+  copyMail.addEventListener("click", async event => {
+    event.preventDefault(); 
+
+    try {
+      await navigator.clipboard.writeText("thecleancandyclub@gmail.com");
+      copyMail.textContent = "(copied!)";
+    } catch (error) {
+      copyMail.textContent = "(copy failed)";
+    }
+
+    setTimeout(() => {
+      copyMail.textContent = originalText;
+    }, 2000);
+  });
+}
