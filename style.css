@@ -464,7 +464,6 @@ h1 a{
     text-align: center;
     border: 5px solid #FE34C8;
     border-radius: 100%;
-    cursor: pointer;
     rotate: calc(-15deg);
     display: flex;
     align-items: center;
@@ -509,8 +508,11 @@ h1 a{
     rotate: calc(10deg);
 }
 
-#founding-info ul li:hover{
+#founding-info a:hover{
+    color: #FE34C8;
+    -webkit-text-stroke: 3px #FE34C8;
 }
+
 
 #quote{
     font-size: 2.5vw;
