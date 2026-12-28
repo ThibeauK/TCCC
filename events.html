@@ -22,7 +22,7 @@
         </div>
         <div id="mail">
             <a class="mail" href="mailto:thecleancandyclub@gmail.com">mail</a>
-            <a class="mail" href="" id="copymail">copy mail</a>
+            <a class="mail" href="" id="copymail">(copy)</a>
         </div>
         </div>
         </div>
@@ -41,35 +41,22 @@
         <div class="section-subject" id="events-collab">
             <div id="projects">
                 <ul>
-                    <li id="events">
-                        <p>EVENTS</p>
-                        <ul class="project-list">
-                            <li class="project-item">
-                                <a href="">Red Bull D.Y.S.</a>
-                            </li>
-                            <li class="project-item" id="active">
-                                <a href="">Oostend Book Fair</a>
-                                <p>Event / Booking · 2026</p>
-                            </li>
-                            <li class="project-item">
-                                <a href="">TENZ 10Y 2024</a>
-                            </li>
-                        </ul>
-                    </li>
-                    <li id="collabs">
-                        <p>COLLABS</p>
-                        <ul class="project-list">
-                            <li class="project-item">
-                                <a href="">2DeuxFilles</a>
-                            </li>
-                            <li class="project-item">
-                                <a href="">tCCC Shoot</a>
-                            </li>
-                            <li class="project-item">
-                                <a href="">Purble Palace</a>
-                            </li>
-                        </ul>
-                    </li>
+<li id="events">
+    <p>EVENTS</p>
+    <ul class="project-list">
+        <li class="project-item"><button class="btn" data-project="redbull">Red Bull D.Y.S.</button></li>
+        <li class="project-item"><button class="btn" data-project="bookfair">Oostend Book Fair</button></li>
+        <li class="project-item"><button class="btn" data-project="tenz">TENZ 10Y 2024</button></li>
+    </ul>
+</li>
+<li id="collabs">
+    <p>COLLABS</p>
+    <ul class="project-list">
+        <li class="project-item"><button class="btn" data-project="deuxfilles">2DeuxFilles</button></li>
+        <li class="project-item"><button class="btn" data-project="shoot">tCCC Shoot</button></li>
+        <li class="project-item"><button class="btn" data-project="purble">Purble Palace</button></li>
+            </ul>
+            </li>
                 </ul>
             </div>
             <div id="image-gallery">
@@ -116,7 +103,10 @@
 
     </div>
 
-
+    <dialog id="lightbox">
+        <button type="button" id="lightbox-close" aria-label="Close">X</button>
+        <img id="lightbox-img" src="" alt="">
+    </dialog>
 <script src="script.js"></script>
 </body>
 </html>

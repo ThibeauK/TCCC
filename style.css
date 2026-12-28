@@ -7,6 +7,9 @@
     box-sizing: border-box;
     font-size: 3vw;
     color: #FE34C8;
+    -webkit-user-select: none; 
+    -ms-user-select: none; 
+    user-select: none;
 }
 
 body{
@@ -89,6 +92,8 @@ strong{
     justify-content: flex-end;
     gap: 5px;
     flex-direction: row;
+    margin-right: -3px;
+    margin-top: 5px;
 }
 
 #external-links #tiktok{
@@ -96,7 +101,7 @@ strong{
 }
 
 .mail{
-    font-size: 1.3vw;
+    font-size: 1.75vw;
     color: white;
     text-decoration: none;
 }
@@ -163,6 +168,7 @@ h1 a{
     height: 10dvh;
     position: fixed;
     top : 1vw;
+    z-index: 1000;
 }
 
 #container #nav .item{
@@ -190,6 +196,7 @@ h1 a{
     padding: 1em;
     scroll-snap-align: center;
     flex-direction: column;
+    max-width: 100vw;
 }
 
 .section-subject{
@@ -401,17 +408,28 @@ h1 a{
 
 #about-us{
     flex-direction: row;
+    padding: 5dvh 0;
+}
+
+
+#about-us-extra-text{
+    padding-top: 45dvh;
 }
 
 #about-us-banner{
-    margin-bottom: -25px;
-    padding-top: 0.5em;
+   position: absolute;
+   width: 30%;
+   right: 5vw;
 }
 
+
 #about-us-banner img{
-    width: 62.5vw;
+    width: 100%;
     border: 1px solid #FE34C8;
     filter: drop-shadow(3px 3px 10px #FE34C8);
+    border-radius: 100%;
+    rotate: calc(-10deg);
+    margin: 0 0 1em 0;
 }
 
 #about-us h1, #about-us p, #about-us a, #about-us strong{
@@ -438,7 +456,7 @@ h1 a{
 
 #founding-info ul li{
     font-size: 30px;
-    width: 50%;
+    width: 45%;
     flex: none;
     color: #FE34C8;
     border: 5px solid black;
@@ -455,7 +473,9 @@ h1 a{
     justify-content: center;
 }
 
-#about-us-extra{
+#founding-info a{
+    font-size: unset;
+    text-decoration: none;
 }
 
 .section-subject .asteriks{
@@ -536,26 +556,88 @@ h1 a{
     gap: 1px;
 }
 
-.project-list #active{
-    rotate: calc(-9deg);
+.btn{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start !important;
+}
+
+.btn:hover{
+    rotate: calc(-6deg);
     -webkit-text-stroke: 10px #000000;
     paint-order: stroke fill;
+}
+
+.project-subtitle{
     
 }
 
-.project-item a{
+.active{
+    rotate: calc(-6deg);
+    -webkit-text-stroke: 10px #000000;
+    paint-order: stroke fill;
+    padding: 15px 0 30px 0;
+    z-index: 100;
+    position: relative;
+    
+    
+}
+
+.project-item .btn{
     text-decoration: none;
+    background-color: unset;
+    color: unset;
 }
 
 #image-gallery .row .project-image{
     width: 20%;
     flex: none;
+    padding: 0;
+    border: 1px solid #FE34C8;
+    filter: drop-shadow(3px 3px 10px #FE34C8);
 }
 
 #image-gallery .row .project-image img{
     width: 100%;
+    object-fit: cover;
+    display: flex;
+    cursor: pointer;
+}
+
+#lightbox{
+    margin: auto;
+    width: 40%;
+    flex: none;
+    padding: 0;
     border: 1px solid #FE34C8;
     filter: drop-shadow(3px 3px 10px #FE34C8);
+    overflow: hidden;
+}
+
+#lightbox::backdrop{
+    background: rgba(0, 0, 0, 0.8);
+}
+
+#lightbox-close{
+    background-color: unset;
+    border: none;
+    position: absolute;
+    display: block;
+    rotate: calc(-10deg);
+    font-weight: 900;
+    top: 0.25em;
+    right: 0.25em;
+    cursor: pointer;
+    filter: drop-shadow(3px 3px 10px #FE34C8);
+}
+
+#lightbox-img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    flex: none;
 }
 
 #project-desciption{
@@ -571,7 +653,7 @@ h1 a{
 
 #attributes p{
     width: fit-content;
-    max-width: 33%;
+    max-width: 50%;
 }
 
 #project-desciption p{
